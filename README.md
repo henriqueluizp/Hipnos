@@ -21,19 +21,6 @@ Mostrar, em uma tela, quanto os últimos 7 dias ficaram abaixo ou acima da meta 
 
 O fluxo das telas está no [desenho do Excalidraw](https://excalidraw.com/#json=frng-L4aHPCl_Od9xy2ro,Ktpj30Ep61jX7SqxXVAFIA).
 
-## Tecnologias
-
-| Ferramenta | Versão |
-|---|---|
-| Kotlin | 2.2.21 |
-| Jetpack Compose com Material 3 | BOM 2025.12.00 |
-| Navigation Compose | 2.9.6 |
-| Room | 2.8.4 |
-| JUnit | 4.13.2 |
-| Gradle / Android Gradle Plugin | 8.14.3 / 8.13.0 |
-| Android Studio | 2025.3 |
-| Android | mínimo 8.0 (SDK 26), alvo SDK 36 |
-
 ## Como abrir e executar
 
 1. Baixe ou clone o repositório.
