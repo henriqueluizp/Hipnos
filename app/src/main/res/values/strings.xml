@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Hipnos</string>
+
+    <string name="descricao_mascote">Hipnos, o menino-deus do sono</string>
+    <string name="boas_titulo">Eu sou Hipnos.</string>
+    <string name="boas_texto">Anote suas noites de sono\ne compare com a sua meta.</string>
+
+    <string name="definir_meta">Definir meta</string>
+    <string name="definir_meta_pergunta">Quantas horas você quer dormir por noite?</string>
+    <string name="minha_meta">Minha meta</string>
+    <string name="horas">horas</string>
+    <string name="minutos">minutos</string>
+    <string name="salvar_meta">Salvar meta</string>
+    <string name="meta_salva">Meta salva.</string>
+    <string name="erro_meta_vazia">Informe sua meta.</string>
+    <string name="erro_meta_minutos">Os minutos vão de 0 a 59.</string>
+    <string name="erro_meta_faixa">Digite uma meta entre 1h00 e 16h00.</string>
+
+    <string name="na_meta">Na meta</string>
+    <plurals name="exatamente_em">
+        <item quantity="one">exatamente, em %d noite</item>
+        <item quantity="other">exatamente, em %d noites</item>
+    </plurals>
+    <plurals name="abaixo_em">
+        <item quantity="one">abaixo da meta, em %d noite</item>
+        <item quantity="other">abaixo da meta, em %d noites</item>
+    </plurals>
+    <plurals name="acima_em">
+        <item quantity="one">acima da meta, em %d noite</item>
+        <item quantity="other">acima da meta, em %d noites</item>
+    </plurals>
+    <string name="legenda_meta">meta %s</string>
+    <string name="sem_registro">sem registro</string>
+    <string name="registrar">Registrar</string>
+    <string name="registrar_noite">Registrar noite</string>
+    <string name="sem_noites">Nenhuma noite ainda</string>
+    <string name="sua_meta">Sua meta é %s por noite.</string>
+    <string name="sem_noites_periodo">Nenhuma noite\nnos últimos 7 dias</string>
+    <string name="ultima_registrada">Última registrada: %1$s, %2$s.</string>
+    <string name="linha_com_noite">%1$s, %2$s, toque para ver</string>
+    <string name="linha_sem_noite">%s, sem registro, toque para registrar</string>
+
+    <string name="detalhe_abaixo">%s abaixo da meta</string>
+    <string name="detalhe_acima">%s acima da meta</string>
+    <string name="editar">Editar</string>
+
+    <string name="voltar">Voltar</string>
+    <string name="acordei_em">Acordei em</string>
+    <string name="dormi_as">Dormi às</string>
+    <string name="acordei_as">Acordei às</string>
+    <string name="sem_hora">--:--</string>
+    <string name="duracao">Duração</string>
+    <string name="sem_duracao">—</string>
+    <string name="salvar_noite">Salvar noite</string>
+    <string name="erro_falta_dormiu">Informe a hora em que dormiu.</string>
+    <string name="erro_falta_acordou">Informe a hora em que acordou.</string>
+    <string name="erro_horarios_iguais">Os dois horários são iguais. Confira a hora em que dormiu e a hora em que acordou.</string>
+    <string name="erro_data_futura">A data não pode ser no futuro.</string>
+    <string name="erro_hora_nao_chegou">Esse horário de acordar ainda não chegou.</string>
+    <string name="aviso_longa">São mais de 12 horas. Confira os horários. Se estiver certo, pode salvar.</string>
+
+    <string name="titulo_hora_dormiu">Hora em que dormiu</string>
+    <string name="titulo_hora_acordou">Hora em que acordou</string>
+    <string name="titulo_data">Data em que acordou</string>
+    <string name="ok">OK</string>
+    <string name="cancelar">Cancelar</string>
+    <string name="substituir_titulo">Substituir esta noite?</string>
+    <string name="salva">Salva</string>
+    <string name="nova">Nova</string>
+    <string name="resumo_noite">%1$s → %2$s · %3$s</string>
+    <string name="intervalo">%1$s → %2$s</string>
+    <string name="substituir">Substituir</string>
+
+    <string name="noite_salva">Noite salva.</string>
+    <string name="noite_atualizada">Noite atualizada.</string>
+    <string name="de_sono">%s de sono</string>
+
+    <!-- Na ordem do java.time: segunda é o primeiro dia. -->
+    <string-array name="dias_curtos">
+        <item>seg</item><item>ter</item><item>qua</item><item>qui</item><item>sex</item><item>sáb</item><item>dom</item>
+    </string-array>
+    <string-array name="dias_longos">
+        <item>segunda</item><item>terça</item><item>quarta</item><item>quinta</item><item>sexta</item><item>sábado</item><item>domingo</item>
+    </string-array>
+    <string-array name="meses">
+        <item>janeiro</item><item>fevereiro</item><item>março</item><item>abril</item><item>maio</item><item>junho</item>
+        <item>julho</item><item>agosto</item><item>setembro</item><item>outubro</item><item>novembro</item><item>dezembro</item>
+    </string-array>
+</resources>
