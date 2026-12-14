@@ -19,7 +19,11 @@ Mostrar, em uma tela, quanto os últimos 7 dias ficaram abaixo ou acima da meta 
 - **Mostra a semana:** uma linha por dia. Um toque abre a noite para ver ou editar, ou leva ao registro de um dia vazio.
 - **Confere os dados:** recusa horários iguais, hora faltando e hora de acordar que ainda não chegou. Acima de 12 horas, só avisa. Se a data já tem registro, pergunta antes de substituir.
 
-O fluxo das telas está no [desenho do Excalidraw](https://excalidraw.com/#json=frng-L4aHPCl_Od9xy2ro,Ktpj30Ep61jX7SqxXVAFIA).
+## Fluxo das telas
+
+O desenho abaixo mostra as telas do app e como se passa de uma para outra.
+
+![Diagrama do fluxo das telas do Hipnos: Boas-vindas, Definir meta, Hoje, detalhe do dia, Registrar noite e os diálogos de data ou hora e de substituição, ligados por setas, com notas sobre as regras de cada tela](docs/fluxo-telas.png)
 
 ## Como abrir e executar
 
